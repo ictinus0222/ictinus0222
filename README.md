@@ -1,37 +1,32 @@
 <h1 align="left">Hey fellow nerd 👋, Nice to meet you</h1>
-<h3 align="center"></h3>
 
+I'm a CS undergrad and 100% Certified Fresh Software Developer at **[100Devs](https://100devs.org/)**, currently making the jump from dev to product. Turns out I love figuring out *what* to build just as much as writing the code.
 
+- 🔭 My first ever published app that made me fall in love with coding was **[Shatranj: Prove your genius!](https://github.com/ictinus0222/Shatranj)** (P.S. This was also my first **Product Management** experience).
 
+- 🌱 I'm currently learning **Product Management** and diving deep into what makes products actually stick.
 
-I'm currently an Undergrad learning CS and am a 100% Certified Fresh Software Developer at **[100Devs](https://100devs.org/)**.
+- 🍻 Built **[DrunkDiary](https://play.google.com/store/apps/details?id=com.drunkdiary.app)**, because every developer needs at least one delightfully unhinged passion project in the portfolio.
 
-- 🔭 My first ever published app that made me fall in love with coding was **[Shatranj: Prove your genius!](https://github.com/ictinus0222/Shatranj)**
-  (P.S. This also was my first **Product Management** Experience)
+- 👾 Built **[HackerDen](https://github.com/ictinus0222/hackerDen)** for the love of the game.
 
-- 🌱 I’m currently studying **Machine Learning and LLMs for my next BIG Project: SPOTTR AI**
+- 🏆 Winner of the **[Social Blitz Award at CodeWithKiro](https://devpost.com/software/hackerden)**.
 
-- 👯 I’m looking to collaborate on **anything!**
+- 👯 I'm looking to collaborate on **anything**, from code to product teardowns.
 
 - 👨‍💻 All of my projects are available at **[my website.](https://sharmakhil.netlify.app)**
 
-- 📝 I also write blogs but **[sometimes i'll start a sentence and i don't even know where it's going...](https://medium.com/@sharmakhil1704)**
+- 📝 I also write blogs, though **[sometimes I'll start a sentence and I don't even know where it's going...](https://medium.com/@sharmakhil1704)**
 
-- 💬 Ask me about clothing in **[Succession](https://www.rottentomatoes.com/tv/succession)**, my love for **[The life of Pablo](https://open.spotify.com/album/7gsWAHLeT0w7es6FofOXk1?si=HrPx4efzRAexJBGe3Qypyg)**, why **[Nice Guys](https://letterboxd.com/film/the-nice-guys/)** is the greatest comedy movie OAT and why there is only one season of **[The Last of Us](https://thelastofus.fandom.com/wiki/The_Last_of_Us_Wiki)** show to exist for me.
+- 💬 Ask me about clothing in **[Succession](https://www.rottentomatoes.com/tv/succession)**, my love for **[The Life of Pablo](https://open.spotify.com/album/7gsWAHLeT0w7es6FofOXk1?si=HrPx4efzRAexJBGe3Qypyg)**, why **[The Nice Guys](https://letterboxd.com/film/the-nice-guys/)** is the greatest comedy movie OAT, and why there is only one season of **[The Last of Us](https://thelastofus.fandom.com/wiki/The_Last_of_Us_Wiki)** show to exist for me.
 
-- 📄 Wanna hire me? **[Here's my Resume!](https://docs.google.com/document/d/1dazSEsDufVEeiywfkHNODpnkiRzqw5WK/)** and I don't really mean the nerd thing (I am a professional).
+- 📄 Wanna hire me? **[Here's my Resume!](https://docs.google.com/document/d/1ZPMYanpqOaazrT8BvdEQxtX1tDfFO7trMYZbytp-PiM/edit?usp=sharing)**
 
-- ⚡ Fun fact **[I have a Podcast too!](https://www.youtube.com/@coffeebrewer-yt)**
-
-
-<br>
+- ⚡ Fun fact: **[I have a Podcast too!](https://www.youtube.com/@coffeebrewer-yt)**
 
 <br>
 
 ## 🌐 Socials:
-<div align=center>
-
-  
 <div align="center">
 
   <a href="https://instagram.com/akhilsaysomething">
@@ -46,23 +41,23 @@ I'm currently an Undergrad learning CS and am a 100% Certified Fresh Software De
   <a href="https://x.com/sharmakhil22">
     <img src="https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white" height="35">
   </a>
-  <a href="https://youtube.com/@@coffeebrewer-yt">
+  <a href="https://youtube.com/@coffeebrewer-yt">
     <img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" height="35">
   </a>
   <a href="mailto:sharmakhil1704@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="35">
   </a>
 
-<div>
-  <img src="https://github.com/user-attachments/assets/01958292-a634-46c8-98f7-2aaca8a6c604" style="width: 30%;">
-</div>
+  <br><br>
 
+  <img src="https://github.com/user-attachments/assets/01958292-a634-46c8-98f7-2aaca8a6c604" width="30%">
+</div>
 
 <br>
 
 ## 💻 Tech Stack:
 
-<div align='left'>
+<div align="left">
 
 ### 👨‍💻 Languages:
 
@@ -80,7 +75,6 @@ I'm currently an Undergrad learning CS and am a 100% Certified Fresh Software De
 ### 📱 Frameworks & Platforms:
 
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) 
 ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) 
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) 
 ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) 
@@ -95,7 +89,7 @@ I'm currently an Undergrad learning CS and am a 100% Certified Fresh Software De
 
 ---
 
-### 🧰 Tools & Services:
+### 🧰 Tools & Product:
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
@@ -118,15 +112,11 @@ I'm currently an Undergrad learning CS and am a 100% Certified Fresh Software De
 
 ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-
 <div align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnk3cWM3c3huNXNhdGE1dnQyYTR6OGVhaXZuZXl0eW9yaGppa3NsbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QT9SVRVexMgOk/giphy.gif" width="25%">
 </div>
 
-
 </div>
-
-
 
 <br>
 
@@ -140,15 +130,12 @@ I'm currently an Undergrad learning CS and am a 100% Certified Fresh Software De
 
 <br>
 
-
-<div align=center>
+<div align="center">
   
 [![wakatime](https://wakatime.com/badge/user/052906a4-3c1c-4185-82ab-aceffa64da00.svg)](https://wakatime.com/@052906a4-3c1c-4185-82ab-aceffa64da00)
 
-
+<br><br>
 
 <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHQxMGFwZ3F4ZWt1enNmaHJwYXNpYWVzYm0ycW1maDY0cWhud2h6dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PZYSUDk0ajJnO/giphy.gif" alt="Coding GIF" width="100%">
 
-
 </div>
-
