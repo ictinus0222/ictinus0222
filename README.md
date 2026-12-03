@@ -1,5 +1,11 @@
 <h1 align="left">Hey fellow nerd 👋, Nice to meet you</h1>
 
+<p align="left">
+  <a href="https://open.spotify.com/track/3qrEG6rQ9Qm72MNWeUKKiU" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Profile_Soundtrack-Press_Play_While_You_Read_(Open_in_Another_Tab)-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Play Profile Soundtrack" />
+  </a>
+</p>
+
 I'm a CS undergrad and 100% Certified Fresh Software Developer at **[100Devs](https://100devs.org/)**, currently making the jump from dev to product. Turns out I love figuring out *what* to build just as much as writing the code.
 
 - 🔭 My first ever published app that made me fall in love with coding was **[Shatranj: Prove your genius!](https://github.com/ictinus0222/Shatranj)** (P.S. This was also my first **Product Management** experience).
