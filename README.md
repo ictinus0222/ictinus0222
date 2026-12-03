@@ -82,13 +82,6 @@ I'm a CS undergrad and 100% Certified Fresh Software Developer at **[100Devs](ht
 
 ---
 
-### 🌐 Hosting & Cloud:
-
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) 
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-
----
-
 ### 🧰 Tools & Product:
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
@@ -108,24 +101,26 @@ I'm a CS undergrad and 100% Certified Fresh Software Developer at **[100Devs](ht
 
 ---
 
+### 🌐 Hosting & Cloud:
+
+![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) 
+![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
+
+---
+
 ### 📊 Productivity & BI:
 
 ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-<div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNnk3cWM3c3huNXNhdGE1dnQyYTR6OGVhaXZuZXl0eW9yaGppa3NsbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/QT9SVRVexMgOk/giphy.gif" width="25%">
-</div>
 
 </div>
 
 <br>
 
-## 📊 Stats:
-<div align="center" style="display: grid; grid-template-columns: repeat(1, 1fr); gap: 16px;">
-  <img src="https://github.r2v.ch/codewars?user=ictinus0222&name=true&top_languages=true&gradient=true&theme=catppuccin_latte" alt="Codewars Stats" style="width: 50%;" />
-  <img src="https://github-readme-stats.vercel.app/api?username=ictinus0222&theme=catppuccin_latte&hide_border=true&include_all_commits=false&count_private=false" alt="GitHub Stats" style="width: 50%;" />
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3c0NTNheW53OHJ0NHU0YW5rbmRxaHk5cnRmbGlybDg1dWVscGNtNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/x4NiXWYbtcqVcv2giy/giphy.gif" alt="Coding GIF" width="50%"/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=ictinus0222&theme=catppuccin_latte&hide_border=true" alt="GitHub Streak Stats" style="width: 50%;" />
+## 🎧 Played Recently:
+<div align="center">
+  <a href="https://open.spotify.com/user/31iy6su3cvlbmei7cg4i4jn5rj74">
+    <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31iy6su3cvlbmei7cg4i4jn5rj74&amp;theme=spotify&amp;count=7&amp;width=600&amp;radius=20&amp;header=0&amp;time=0&amp;logo=0&amp;avatar=0&amp;unique=1&amp;progress=0&amp;explicit=0" alt="Spotify recently played" width="600" />
+  </a>
 </div>
 
 <br>
